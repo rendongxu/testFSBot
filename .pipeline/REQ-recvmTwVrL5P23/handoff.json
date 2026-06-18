@@ -1,0 +1,14 @@
+{
+  "stage": "coder",
+  "done": "在 README.md 保留标题 # testFSBot，并新增一行含「测试」语义的说明文字，满足 PRD 全部验收标准。",
+  "decisions": [
+    "测试说明文案采用「这是一行测试说明，用于验证需求澄清到实现的流程。」，简短可读且含「测试」语义。",
+    "PRD 明确仅允许修改 README.md，未引入单元测试文件或测试框架；仓库无 AGENTS.md、无业务代码与既有测试命令。"
+  ],
+  "leftover": [
+    "无功能遗留；若下游需自动化校验 README 内容，可另加脚本或 CI（本次 PRD 范围外）。"
+  ],
+  "files_touched": [
+    "README.md"
+  ]
+}
